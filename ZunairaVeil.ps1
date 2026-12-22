@@ -58,7 +58,7 @@ function Show-Banner {
     }
     Write-Host ''
     Write-Center "$Heart $Heart $Heart   I  L O V E  Y O U   $Heart $Heart $Heart" 'Red'
-    Write-Center "~ For Zunaira, the most beautiful name in my heart ~" 'Magenta'
+    Write-Center "~ For Zunaira, the most beautiful name in my friend's heart ~" 'Magenta'
     Write-Center "~ Every flower here blooms for you ~" 'Cyan'
     Write-Center "Build by SeemPrive  |  v2.1" 'Yellow'
     Write-Garden
